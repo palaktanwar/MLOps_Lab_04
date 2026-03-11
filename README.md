@@ -51,22 +51,3 @@ MLOps_Lab_04/
 - FastAPI, Uvicorn, scikit-learn, joblib, Pydantic
 ```
 
-Press **Cmd+S** to save.
-
----
-
-**Step 11: Verify your structure**
-
-Your VS Code sidebar should now look like this:
-```
-lab_04/
-├── model/                  (empty folder)
-├── src/
-│   ├── __init__.py
-│   ├── data.py
-│   ├── main.py
-│   ├── predict.py
-│   └── train.py
-├── .gitignore
-├── README.md
-└── requirements.txt
